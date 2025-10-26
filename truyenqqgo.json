@@ -1,0 +1,24 @@
+{
+    "id": "truyenqqgo",
+    "name": "TruyenQQGo Comics",
+    "description": "Nguồn truyện tranh từ https://truyenqqgo.com/",
+    "url": "https://truyenqqgo.com/",
+    "color": "#FF0000",
+    "image": {
+        "url": "https://example.com/logo.png",
+        "type": "contain",
+        "height": 1000,
+        "width": 1000
+    },
+    "grid_number": 2,
+    "groups": [
+        {
+            "id": "comics-group",
+            "name": "Truyện Tranh",
+            "display": "horizontal",
+            "grid_number": 3,
+            "enable_detail": true,
+            "channels": []
+        }
+    ]
+}
